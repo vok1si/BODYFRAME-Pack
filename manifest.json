@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "BODYFRAME",
-  "revision": 6,
+  "revision": 7,
   "minecraft": "1.21.1",
   "neoforge": "21.1.267",
   "cleanDirs": [
@@ -75,10 +75,10 @@
       "url": "https://github.com/vok1si/BODYFRAME-Pack/releases/download/mods/sodium-neoforge-0.6.13%2Bmc1.21.1.jar"
     },
     {
-      "path": "mods/tacz-neoforge-1.21.1-1.2.0-r2.jar",
-      "size": 136052815,
-      "sha256": "ecc5c01ed29c1aa4c7366c4a639189a13c1584fe6d6ffe47a47d823e7cf39018",
-      "url": "https://github.com/vok1si/BODYFRAME-Pack/releases/download/mods/tacz-neoforge-1.21.1-1.2.0-r2.jar"
+      "path": "mods/tacz-neoforge-1.21.1-1.2.0-r2-scopefix.jar",
+      "size": 136053419,
+      "sha256": "8aa94f761fb5be5a4e827e9fbc296c1d1de1040d01bdd21a518d867bcd978383",
+      "url": "https://github.com/vok1si/BODYFRAME-Pack/releases/download/mods/tacz-neoforge-1.21.1-1.2.0-r2-scopefix.jar"
     },
     {
       "path": "mods/warbornexplosives-0.2.2.jar",
