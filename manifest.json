@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "BODYFRAME",
-  "revision": 8,
+  "revision": 9,
   "minecraft": "1.21.1",
   "neoforge": "21.1.267",
   "cleanDirs": [
@@ -43,6 +43,12 @@
       "size": 2438548,
       "sha256": "3e3f94d2d5cdcb8145c4385d521974aa2d8669b2cc212351f70cf06488182e83",
       "url": "https://github.com/vok1si/BODYFRAME-Pack/releases/download/mods/iris-neoforge-1.8.12%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/pb-arena-rules-0.1.0.jar",
+      "size": 5610,
+      "sha256": "789619cb95656f5b87ec4f0a32db2b4298540fbfbb30aa2b1ebcca0adb426a7f",
+      "url": "https://github.com/vok1si/BODYFRAME-Pack/releases/download/mods/pb-arena-rules-0.1.0.jar"
     },
     {
       "path": "mods/pbmapi-0.3.0.jar",
